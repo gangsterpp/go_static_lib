@@ -1,0 +1,8 @@
+framework module "Go_static_lib" {
+	header "ref.h"
+    header "Go_static_lib.objc.h"
+    header "Universe.objc.h"
+    header "Go_static_lib.h"
+
+    export *
+}
