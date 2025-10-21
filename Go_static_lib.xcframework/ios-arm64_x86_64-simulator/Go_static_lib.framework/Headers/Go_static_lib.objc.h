@@ -11,14 +11,8 @@
 #include "Universe.objc.h"
 
 
-/**
- * ReadStringFromFile читает строку из файла.
- */
 FOUNDATION_EXPORT NSString* _Nonnull Go_static_libReadStringFromFile(NSString* _Nullable filePath, NSError* _Nullable* _Nullable error);
 
-/**
- * WriteStringToFile записывает строку в файл.
- */
 FOUNDATION_EXPORT BOOL Go_static_libWriteStringToFile(NSString* _Nullable filePath, NSString* _Nullable content, NSError* _Nullable* _Nullable error);
 
 #endif
